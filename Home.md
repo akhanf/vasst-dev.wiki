@@ -6,7 +6,3 @@
 
 ## General information
 
-
-## Workflows
-
-Diffusion Pipelines
